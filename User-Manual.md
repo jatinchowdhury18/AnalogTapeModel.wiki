@@ -66,4 +66,4 @@ If you notice any bugs or have any questions, feel free to [email me directly](m
 
 Enjoy!
 
-- Jatin Chowdhury
+Jatin Chowdhury
