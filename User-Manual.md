@@ -2,7 +2,9 @@ Hello! This is a user manual for the CHOWTapeModel plugin, currently available a
 
 ## Installation
 
-Binaries can be downloaded from the [`Plugin/Bin`](https://github.com/jatinchowdhury18/AnalogTapeModel/tree/master/Plugin/Bin) folder on GitHub.
+Binaries can be downloaded from the [Releases page](https://github.com/jatinchowdhury18/AnalogTapeModel/releases).
+For experimental features, the most recent builds (potentially unstable),
+see the [`Plugin/Bin`](https://github.com/jatinchowdhury18/AnalogTapeModel/tree/master/Plugin/Bin) folder.
 
 ### Windows
 
@@ -52,6 +54,14 @@ Physical tape machines also have a frequency response that is affected by the am
 
 **Speed** controls the tape speed as it effects the above loss effects, measured in inches per second (ips). While this control is continuous, it is typical to run tape at 7.5, 15, or 30 ips.
 
+### Tape Degradation Parameters
+
+The degradation parameters control a simulation of damaged tape. **Depth** and **Amount** control the amount of degradation that is added to the tape, while **Variance** adds a time-varying randomness to the degradataion.
+
+### Chew Parameters
+
+The chew parameters simulate tape that has been chewed up by a broken tape machine. **Depth** controls how deep the tape is chewed; **Frequency** controls how much space there is between bits of tape that have been chewed up.
+
 ### Flutter Parameters
 
 Tape machines also exhibit timing irregularities, often due to small imperfections in the mechanics of the machine causing the tape to subtly speed up and slow down while being played back. The flutter characteristic in this plugin was measured from my own Sony TC-260 tape machine.
@@ -59,6 +69,14 @@ Tape machines also exhibit timing irregularities, often due to small imperfectio
 **Rate** controls the rate of flutter, with higher values causing the flutter to occur faster.
 
 **Depth** controls the depth of the flutter, with 0 meaning that no flutter is occuring, and higher values making the flutter more noticeable.
+
+### Wow Parameters
+
+"Wow" is similar to flutter but on a much longer time scale, and contains similar controls.
+
+### Presets
+
+The presets provide a quick way to achieve a certain sound with the plugin. To submit your own preset to be added the the plugin, see the [Presets GitHub Issue](https://github.com/jatinchowdhury18/AnalogTapeModel/issues/30).
 
 ## Feedback
 
